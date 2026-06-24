@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AK Campaign - Earn Rewards & Campaigns Dashboard</title>
+  <link rel="stylesheet" href="./style.css?v=8">
+</head>
+<body>
+
+  <div class="playground-container" id="playground">
+    
+    <!-- LEFT PANEL: USER APP SIMULATOR (Centered on screen for public users) -->
+    <div class="user-simulator-panel" id="user-simulator-pane">
+      
+      <div class="phone-mockup">
+
+        <!-- Phone Content Viewport -->
+        <div class="phone-content" id="phone-viewport">
+          
+          <!-- Slide-out Menu Drawer -->
+          <div class="sidebar-overlay" id="user-sidebar-overlay"></div>
+          <div class="sidebar-drawer" id="user-sidebar-drawer">
+            <div class="sidebar-header">
+              <div class="sidebar-profile">
+                <div class="sidebar-avatar" id="menu-avatar">M</div>
+                <div class="profile-info">
+                  <div class="profile-name" id="menu-user-name">MOLUGURI AKSHAY</div>
+                  <div class="profile-badge">
+                    <svg width="10" height="10" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                    VERIFIED
+                  </div>
+                </div>
+                <button class="view-profile-btn" id="menu-view-profile">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+              <div class="sidebar-stats-card">
+                <div class="stat-box">
+                  <span>Total Earned</span>
+                  <div class="stat-val"><div class="coin-icon">AK</div> <span id="menu-total-earned">6.00</span></div>
+                </div>
+                <div class="stat-box">
+                  <span>Withdrawn</span>
+                  <div class="stat-val"><div class="coin-icon">AK</div> <span id="menu-total-withdrawn">0.00</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sidebar-menu">
+              <div class="menu-section-label">Main</div>
+              <div class="menu-item" id="menu-link-wallet">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                  My Wallet
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item" id="menu-link-transactions">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                  Transactions
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item" id="menu-link-settings">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M8 14h.01M12 14h.01M16 14h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Payment Settings
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+
+              <div class="menu-section-label">Rewards</div>
+              <div class="menu-item" id="menu-link-refer">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  Refer & Earn
+                </div>
+                <div style="display:flex; align-items:center; gap:66px;">
+                  <span class="menu-badge">Trending</span>
+                  <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </div>
+              </div>
+              <div class="menu-item" id="menu-link-rewards">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                  Rewards Hub
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+
+              <div class="menu-section-label">More</div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/></svg>
+                  Rate Us
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+                  Notifications
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                  Help & Support
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                  Join Telegram
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12H3m3 3L3 12l3-3m15 3h-6m3 3l3-3-3-3"/></svg>
+                  Privacy Policy
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6M9 16h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                  Terms & Conditions
+                </div>
+                <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </div>
+
+              <!-- Gated Sign Out/Log Out option at the bottom -->
+              <div class="menu-item" id="menu-link-signout" style="color:var(--danger); border-top:1px solid var(--border-color); padding-top:14px; margin-top:14px; border-radius:0;">
+                <div class="menu-item-left" style="color:var(--danger);">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                  Log Out
+                </div>
+              </div>
+            </div>
+            <div class="sidebar-version">Version 4.1.17</div>
+          </div>
+
+          <!-- Views Wrapper -->
+          <div class="view-container">
+
+            <!-- 0. LOGIN / SIGNUP / AUTH VIEW (Default Active) -->
+            <div class="app-view active" id="view-auth">
+              <div style="padding: 30px 24px; display:flex; flex-direction:column; justify-content:center; align-items:center; min-height:100%; gap:20px;">
+                <div style="text-align:center;">
+                  <div class="coin-icon" id="auth-logo-trigger" style="width:60px; height:60px; font-size:22px; margin: 0 auto 12px auto; box-shadow: 0 8px 20px rgba(75, 73, 233, 0.25); cursor:pointer;">AK</div>
+                  <h2 style="font-size:24px; font-weight:800; color:var(--primary);">AK CAMPAIGN</h2>
+                  <p style="font-size:12px; color:var(--text-secondary); margin-top:4px;">Earn Coins by Completing Simple Tasks</p>
+                </div>
+
+                <!-- Sign In / Register toggle slider -->
+                <div style="display:flex; width:100%; background:#f1f5f9; border-radius:30px; padding:4px; margin-top:10px;">
+                  <button id="btn-auth-toggle-signin" style="flex:1; border:none; padding:10px; border-radius:26px; font-weight:700; font-size:13px; cursor:pointer; background:var(--primary); color:white; transition:var(--transition);">Sign In</button>
+                  <button id="btn-auth-toggle-signup" style="flex:1; border:none; padding:10px; border-radius:26px; font-weight:700; font-size:13px; cursor:pointer; background:transparent; color:var(--text-secondary); transition:var(--transition);">Register</button>
+                </div>
+
+                <!-- Auth Forms Card -->
+                <div style="width:100%; background:white; padding:20px; border-radius:20px; box-shadow:var(--shadow-sm); border:1px solid var(--border-color);">
+                  
+                  <!-- Form 1: Sign In -->
+                  <div id="auth-signin-form-panel" style="display:flex; flex-direction:column; gap:14px;">
+                    <div class="form-group">
+                      <label>Email Address or Phone Number</label>
+                      <input type="text" id="auth-login-identifier" placeholder="e.g. name@example.com">
+                    </div>
+                    <div class="form-group">
+                      <label>Password</label>
+                      <input type="password" id="auth-login-password" placeholder="••••••••">
+                    </div>
+                    <button class="modal-submit-btn" id="btn-auth-login">Login to Account</button>
+                  </div>
+
+                  <!-- Form 2: Sign Up (Hidden initially) -->
+                  <div id="auth-signup-form-panel" style="display:none; flex-direction:column; gap:14px;">
+                    <div class="form-group">
+                      <label>Full Name</label>
+                      <input type="text" id="auth-reg-name" placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                      <label>Email Address</label>
+                      <input type="email" id="auth-reg-email" placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                      <label>Mobile Number</label>
+                      <input type="text" id="auth-reg-phone" placeholder="e.g. +91 9876543210">
+                    </div>
+                    <div class="form-group">
+                      <label>Password</label>
+                      <input type="password" id="auth-reg-password" placeholder="Create login password">
+                    </div>
+                    <div class="form-group">
+                      <label>Referral Code (Optional)</label>
+                      <input type="text" id="auth-reg-refer" placeholder="e.g. AK9928">
+                    </div>
+                    <button class="modal-submit-btn" id="btn-auth-register">Create Account</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- 1. HOME VIEW -->
+            <div class="app-view" id="view-home">
+              <div class="app-header">
+                <button class="header-menu-btn" id="home-menu-trigger">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+                <span class="header-title">AK Campaign</span>
+                <div class="header-profile-avatar" id="home-avatar-btn">M</div>
+              </div>
+              
+              <!-- Programmatic Top Ad Slot -->
+              <div id="app-ad-banner-top" class="programmatic-ad-wrapper"></div>
+
+              <!-- Sponsorship Banners Slider -->
+              <div id="app-sponsorship-slider-wrapper" class="sponsorship-slider-wrapper" style="display:none;">
+                <div class="sponsorship-slider" id="app-sponsorship-slider"></div>
+                <div class="sponsorship-dots" id="app-sponsorship-dots"></div>
+              </div>
+
+              <div class="home-welcome-bar">
+                <div class="welcome-text">Good morning,</div>
+                <div class="welcome-user" id="welcome-user-name">MOLUGURI!</div>
+              </div>
+
+              <!-- Alert Strip -->
+              <div class="reward-alert-strip">
+                <div class="alert-message">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+                  <span>Claim your rewards instantly</span>
+                </div>
+                <button class="alert-btn" id="home-alert-btn">Complete</button>
+              </div>
+
+              <!-- Balance Card -->
+              <div class="balance-card-home">
+                <div class="balance-card-header">
+                  <div class="card-label">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                    Available Balance
+                  </div>
+                  <button class="wallet-badge-btn" id="home-go-wallet-btn">
+                    <svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                    Wallet
+                  </button>
+                </div>
+                <div class="balance-amount-row">
+                  <div class="coin-icon" style="width:36px; height:36px; font-size:13px;">AK</div>
+                  <span id="home-wallet-balance">6.00</span>
+                </div>
+                <div class="balance-card-actions">
+                  <button class="card-action-btn" id="home-invite-btn">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 10.742l5.263 2.63m0-4.744L8.684 11.258M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    Invite Friends
+                  </button>
+                  <button class="card-action-btn" id="home-help-btn">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    Get Help
+                  </button>
+                </div>
+              </div>
+
+              <!-- Grid Actions -->
+              <div class="actions-grid">
+                <div class="action-grid-item" id="act-daily">
+                  <div class="action-icon-circle blue">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <span class="action-label">Daily Check-In</span>
+                </div>
+                <div class="action-grid-item" id="act-lucky">
+                  <div class="action-icon-circle green">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                  </div>
+                  <span class="action-label">Lucky Draw</span>
+                </div>
+                <div class="action-grid-item" id="act-spin">
+                  <div class="action-icon-circle orange">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H17"/></svg>
+                  </div>
+                  <span class="action-label">Spin & Win</span>
+                </div>
+                <div class="action-grid-item" id="act-watch">
+                  <div class="action-icon-circle red">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <span class="action-label">Watch & Earn</span>
+                </div>
+              </div>
+
+              <!-- Important Updates Carousel -->
+              <div class="section-header-row">
+                <span class="section-title">Important Updates</span>
+              </div>
+              
+              <div class="important-updates-carousel">
+                <div class="banner-card" id="youtube-banner-btn" style="cursor:pointer;">
+                  <div class="banner-header">AK Campaign</div>
+                  <div class="banner-title">Subscribe Our YouTube Channel</div>
+                  <div class="banner-subtitle">Get Daily Lifafa & Promo Codes</div>
+                  <button class="banner-btn">CLICK HERE</button>
+                  <div class="banner-phone-mock">
+                    <svg width="36" height="36" fill="red" viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.517 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.508 9.388.508 9.388.508s7.517 0 9.388-.508a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Offers Tabs and List -->
+              <div class="section-header-row">
+                <span class="section-title">Exclusive Campaigns</span>
+                <span class="section-link" id="home-view-all-offers">See All</span>
+              </div>
+
+              <div class="offers-tab-bar" id="home-offers-tabs">
+                <button class="category-tab active" data-category="All">All</button>
+                <button class="category-tab" data-category="Trending">Trending 🔥</button>
+                <button class="category-tab" data-category="Demat Account">Demat Account</button>
+              </div>
+
+              <div class="offers-list" id="home-offers-list">
+                <!-- Offers populated dynamically by JavaScript -->
+              </div>
+            </div>
+
+            <!-- 2. OFFERS VIEW -->
+            <div class="app-view" id="view-offers">
+              <div class="app-header">
+                <button class="header-menu-btn" id="offers-menu-trigger">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+                <span class="header-title" style="color:var(--primary);">Offers</span>
+                <div class="header-profile-avatar" id="offers-avatar-btn">M</div>
+              </div>
+              <div style="padding:16px;">
+                <div class="form-group" style="margin-bottom:14px;">
+                  <input type="text" id="offers-search-bar" placeholder="Search campaigns...">
+                </div>
+                <div class="offers-tab-bar" id="all-offers-tabs" style="padding:0 0 14px 0;">
+                  <button class="category-tab active" data-category="All">All</button>
+                  <button class="category-tab" data-category="Trending">Trending 🔥</button>
+                  <button class="category-tab" data-category="Demat Account">Demat Account</button>
+                </div>
+                <div class="offers-list" id="offers-view-list" style="padding:0;">
+                  <!-- Offers populated by JavaScript -->
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. REWARDS VIEW -->
+            <div class="app-view" id="view-rewards">
+              <div class="app-header">
+                <button class="header-menu-btn" id="rewards-menu-trigger">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+                <span class="header-title" style="color:var(--accent-green-dark);">Rewards Hub</span>
+                <div class="header-profile-avatar" id="rewards-avatar-btn">M</div>
+              </div>
+              
+              <div class="rewards-streak-card">
+                <div class="rewards-streak-title">Daily Check-In Progress</div>
+                <div class="streak-day-dots" id="streak-dots-container">
+                  <!-- Dots generated dynamically -->
+                </div>
+              </div>
+
+              <div class="section-header-row" style="padding-top:10px;">
+                <span class="section-title">Milestone Challenges</span>
+              </div>
+              <div style="padding: 0 16px; display:flex; flex-direction:column; gap:12px;">
+                <div class="offer-card" style="border-left-color: var(--accent-orange);">
+                  <div class="offer-details">
+                    <div class="offer-title">Complete 3 Campaigns</div>
+                    <div class="offer-subtitle">Complete 3 campaigns to unlock bonus points</div>
+                    <div style="margin-top:8px; font-size:11px; font-weight:700; color:var(--text-secondary);">Progress: <span id="challenge-offers-count">0</span> / 3</div>
+                  </div>
+                  <div class="offer-reward-badge" style="background:var(--accent-orange-light); color:var(--accent-orange);">
+                    +50 AK
+                  </div>
+                </div>
+                <div class="offer-card" style="border-left-color: var(--primary);">
+                  <div class="offer-details">
+                    <div class="offer-title">Invite 3 Friends</div>
+                    <div class="offer-subtitle">Referred friends must complete at least 1 offer</div>
+                    <div style="margin-top:8px; font-size:11px; font-weight:700; color:var(--text-secondary);">Progress: <span id="challenge-refer-count">1</span> / 3</div>
+                  </div>
+                  <div class="offer-reward-badge">
+                    +100 AK
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. WALLET VIEW -->
+            <div class="app-view" id="view-wallet">
+              <div class="app-header">
+                <button class="header-menu-btn" id="wallet-menu-trigger">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+                <span class="header-title" style="color:var(--text-primary);">Wallet</span>
+                <div class="header-profile-avatar" id="wallet-avatar-btn">M</div>
+              </div>
+
+              <!-- Available Balance Purple Card -->
+              <div class="wallet-available-card">
+                <div class="wallet-card-bg-icon">
+                  <svg width="100" height="100" fill="currentColor" viewBox="0 0 24 24"><path d="M21 18V6H3v12h18M21 4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h18z"/></svg>
+                </div>
+                <div class="wallet-lbl-row">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                  Available Balance
+                </div>
+                <div class="wallet-balance-num">
+                  <div class="coin-icon" style="width:40px; height:40px; font-size:15px;">AK</div>
+                  <span id="wallet-balance-amount">6.00</span>
+                </div>
+                <div class="wallet-note">Withdraw anytime to your UPI or Bank</div>
+              </div>
+
+              <!-- Wallet actions grid (Withdraw, Methods, History) -->
+              <div class="wallet-actions-row">
+                <div class="wallet-action-box" id="wallet-btn-withdraw">
+                  <div class="wallet-action-icon">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  </div>
+                  <span class="wallet-action-lbl">Withdraw</span>
+                </div>
+                <div class="wallet-action-box" id="wallet-btn-methods">
+                  <div class="wallet-action-icon">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                  </div>
+                  <span class="wallet-action-lbl">Methods</span>
+                </div>
+                <div class="wallet-action-box" id="wallet-btn-history">
+                  <div class="wallet-action-icon">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <span class="wallet-action-lbl">History</span>
+                </div>
+              </div>
+
+              <!-- Recent Activity Log -->
+              <div class="section-header-row">
+                <span class="section-title">Recent Activity</span>
+                <span class="section-link" id="wallet-view-all-activity">See All</span>
+              </div>
+
+              <div class="activity-section">
+                <!-- Group Header (e.g. 16 Mar 2026) -->
+                <div class="activity-date-group" id="activity-group-date">16 MAR 2026</div>
+                <div class="activity-list" id="activity-list-container">
+                  <!-- Activity log items populated by JavaScript -->
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. REFER VIEW -->
+            <div class="app-view" id="view-refer">
+              <div class="app-header">
+                <button class="header-menu-btn" id="refer-menu-trigger">
+                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+                <span class="header-title" style="color:var(--accent-orange);">Refer & Earn</span>
+                <div class="header-profile-avatar" id="refer-avatar-btn">M</div>
+              </div>
+              
+              <div class="refer-container">
+                <div class="refer-illustration">
+                  <svg width="60" height="60" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                
+                <div class="refer-text-box">
+                  <div class="refer-title">Invite Friends & Earn Coins</div>
+                  <div class="refer-desc">Get +10 AK Coins when your friend signs up and completes their first offer campaign. They get +5 AK Coins instantly!</div>
+                </div>
+
+                <div class="refer-code-card">
+                  <span class="refer-lbl">Your Referral Code</span>
+                  <div class="refer-code-val" id="referral-code-display">AK9928</div>
+                  <button class="refer-btn-share" id="btn-share-code">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 10.742l5.263 2.63m0-4.744L8.684 11.258M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    Share Code
+                  </button>
+                </div>
+
+                <div class="referral-list-card">
+                  <div class="referral-list-title">My Referrals</div>
+                  <div class="referral-users-list" id="referrals-container">
+                    <!-- Referral list populated by JavaScript -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Programmatic Ad Slot Bottom -->
+          <div id="app-ad-banner-bottom" class="programmatic-ad-wrapper"></div>
+
+          <!-- Bottom Navigation Bar (Hidden on Auth views, shown when logged in) -->
+          <div class="phone-bottom-nav" id="app-bottom-navigation" style="display:none;">
+            <div class="nav-tab" id="tab-offers">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span>Offers</span>
+            </div>
+            <div class="nav-tab" id="tab-rewards">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Rewards</span>
+            </div>
+            <div class="nav-tab active" id="tab-home">
+              <div class="nav-icon-container">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+              </div>
+              <span>Home</span>
+            </div>
+            <div class="nav-tab nav-tab-wallet-highlight" id="tab-wallet">
+              <div class="nav-icon-container">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+              </div>
+              <span>Wallet</span>
+            </div>
+            <div class="nav-tab" id="tab-refer">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
+              <span>Refer</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- RIGHT PANEL: ADMIN PANEL DASHBOARD (Hidden/Blocked by default) -->
+    <div class="admin-dashboard-panel" id="admin-dashboard-pane" style="display: none;">
+      <!-- Exit Admin Button -->
+      <button class="maximize-btn" id="btn-admin-signout" title="Exit Admin Portal" style="right: 15px; background:var(--danger); border:none; color:white; font-size:11px; font-weight:700; width:auto; padding: 0 12px;">
+        Exit Admin
+      </button>
+
+      <!-- Admin Top Header -->
+      <div class="admin-header">
+        <div class="admin-logo-row">
+          <svg width="24" height="24" fill="var(--primary-light)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <div class="admin-logo-txt">AK Campaign</div>
+          <span class="admin-logo-badge">Admin Panel</span>
+        </div>
+        <div class="admin-profile-row">
+          <span style="font-size:12px; font-weight:600; color:#94a3b8;">Administrator</span>
+          <div class="admin-avatar">A</div>
+        </div>
+      </div>
+
+      <!-- Admin Nav Tabs -->
+      <div class="admin-nav-tabs">
+        <div class="admin-tab active" data-admin-tab="overview">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z"/></svg>
+          Overview
+        </div>
+        <div class="admin-tab" data-admin-tab="users">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          User Management
+        </div>
+        <div class="admin-tab" data-admin-tab="offers">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+          Offer Sections
+        </div>
+        <div class="admin-tab" data-admin-tab="withdrawals">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          Withdrawal Requests
+        </div>
+        <div class="admin-tab" data-admin-tab="submissions">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          Offer Submissions
+        </div>
+        <div class="admin-tab" data-admin-tab="settings">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          System Settings
+        </div>
+        <div class="admin-tab" data-admin-tab="ads">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/></svg>
+          Ads Manager
+        </div>
+      </div>
+
+      <!-- Admin Content Viewport -->
+      <div class="admin-content">
+
+        <!-- 1. OVERVIEW VIEW -->
+        <div class="admin-view active" id="admin-view-overview">
+          <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+              <div class="admin-stat-details">
+                <span class="admin-stat-label">Total Registered Users</span>
+                <span class="admin-stat-number" id="admin-stat-users">1</span>
+              </div>
+              <div class="admin-stat-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="admin-stat-details">
+                <span class="admin-stat-label">Total Coins Earned</span>
+                <span class="admin-stat-number" id="admin-stat-coins">6.00</span>
+              </div>
+              <div class="admin-stat-icon" style="background: rgba(16, 185, 129, 0.15); color: #34d399;">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="admin-stat-details">
+                <span class="admin-stat-label">Pending Withdrawals</span>
+                <span class="admin-stat-number" id="admin-stat-withdrawals">0</span>
+              </div>
+              <div class="admin-stat-icon" style="background: rgba(249, 115, 22, 0.15); color: #fb923c;">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="admin-stat-details">
+                <span class="admin-stat-label">Active Campaigns</span>
+                <span class="admin-stat-number" id="admin-stat-offers">3</span>
+              </div>
+              <div class="admin-stat-icon" style="background: rgba(139, 92, 246, 0.15); color: #a78bfa;">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pending Tasks Section -->
+          <div class="admin-table-container">
+            <div class="admin-table-header">
+              <span class="admin-table-title">Recent Activity Logs</span>
+            </div>
+            <table class="admin-table" id="admin-recent-activity-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Action</th>
+                  <th>Amount</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="admin-overview-activity-tbody">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2. USER MANAGEMENT VIEW -->
+        <div class="admin-view" id="admin-view-users">
+          <div class="admin-table-container">
+            <div class="admin-table-header">
+              <span class="admin-table-title">Registered Users</span>
+              <div class="admin-table-actions">
+                <input type="text" class="admin-search-input" id="admin-user-search" placeholder="Search user...">
+              </div>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>User Profile</th>
+                  <th>Contact Info</th>
+                  <th>Wallet Balance</th>
+                  <th>Total Earned</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-tbody">
+                <!-- User rows dynamically generated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3. OFFER MANAGEMENT VIEW -->
+        <div class="admin-view" id="admin-view-offers">
+          <div class="admin-table-container">
+            <div class="admin-table-header">
+              <span class="admin-table-title">Active Reward Campaigns</span>
+              <div class="admin-table-actions">
+                <button class="admin-btn" id="admin-btn-add-offer">Add New Campaign</button>
+              </div>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Campaign Name</th>
+                  <th>Subtitle / Task</th>
+                  <th>Category</th>
+                  <th>Coins Offered</th>
+                  <th>Rating</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-offers-tbody">
+                <!-- Offer rows dynamically generated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4. WITHDRAWALS VIEW -->
+        <div class="admin-view" id="admin-view-withdrawals">
+          <div class="admin-table-container">
+            <div class="admin-table-header">
+              <span class="admin-table-title">Withdrawal Settlement Requests</span>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Method</th>
+                  <th>Payment Details</th>
+                  <th>Coins (AK)</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-withdrawals-tbody">
+                <!-- Withdrawal rows dynamically generated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 5. SUBMISSIONS VIEW -->
+        <div class="admin-view" id="admin-view-submissions">
+          <div class="admin-table-container">
+            <div class="admin-table-header">
+              <span class="admin-table-title">Pending Campaign Claim Submissions</span>
+            </div>
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Campaign</th>
+                  <th>Submission Proof</th>
+                  <th>Coins Reward</th>
+                  <th>Date</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-submissions-tbody">
+                <!-- Submissions rows dynamically generated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6. SYSTEM SETTINGS VIEW -->
+        <div class="admin-view" id="admin-view-settings">
+          <div class="admin-table-container" style="max-width: 600px; margin: 0 auto; padding: 24px;">
+            <div class="admin-table-header" style="margin-bottom: 20px;">
+              <span class="admin-table-title">System & Referral Settings</span>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              
+              <!-- Referral Reward Setting -->
+              <div class="form-group">
+                <label style="font-weight:700; color:var(--text-primary); display:block; margin-bottom:6px;">Referral Bonus (AK Coins)</label>
+                <div style="font-size:11px; color:var(--text-secondary); margin-bottom:8px;">Amount credited to the user who shares their referral code when a friend completes their first campaign.</div>
+                <input type="number" id="admin-settings-refer-bonus" step="0.1" min="0" placeholder="10.00" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border-color);">
+              </div>
+
+              <!-- Signup Reward Setting -->
+              <div class="form-group">
+                <label style="font-weight:700; color:var(--text-primary); display:block; margin-bottom:6px;">Signup Bonus (AK Coins)</label>
+                <div style="font-size:11px; color:var(--text-secondary); margin-bottom:8px;">Amount credited to the newly registered user when they sign up using a valid referral code.</div>
+                <input type="number" id="admin-settings-signup-bonus" step="0.1" min="0" placeholder="5.00" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border-color);">
+              </div>
+
+              <!-- Admin Passcode Setting -->
+              <div class="form-group">
+                <label style="font-weight:700; color:var(--text-primary); display:block; margin-bottom:6px;">Admin Passcode</label>
+                <div style="font-size:11px; color:var(--text-secondary); margin-bottom:8px;">The secure passcode used to access the Administrator Panel. Make sure to keep it safe.</div>
+                <input type="text" id="admin-settings-passcode" placeholder="akshay123M@" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border-color);">
+              </div>
+
+              <button class="admin-btn" id="btn-admin-save-settings" style="width:100%; padding:12px; margin-top:10px;">Save System Settings</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. ADS MANAGER VIEW -->
+        <div class="admin-view" id="admin-view-ads">
+          <div class="admin-table-container" style="max-width: 700px; margin: 0 auto; padding: 24px;">
+            <div class="admin-table-header" style="margin-bottom: 20px;">
+              <span class="admin-table-title">Ads & Monetization Manager</span>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:24px;">
+              
+              <!-- SECTION 1: Programmatic Script Injection -->
+              <div style="background:#1e293b; border:1px solid #334155; padding:18px; border-radius:12px; color:white;">
+                <h3 style="font-size:15px; font-weight:700; color:#38bdf8; margin-bottom:12px; display:flex; align-items:center; gap:8px;">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                  Programmatic Ad Networks (AdSense / Monetag / Adsterra)
+                </h3>
+                
+                <div class="form-group" style="margin-bottom:14px;">
+                  <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Enable Script Injection</label>
+                  <select id="admin-ads-enabled" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px;">
+                    <option value="true">Active (Inject Script Tags)</option>
+                    <option value="false">Inactive (Disabled)</option>
+                  </select>
+                </div>
+
+                <div class="form-group" style="margin-bottom:14px;">
+                  <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Paste Ad JavaScript / HTML Code</label>
+                  <textarea id="admin-ads-script-code" rows="4" placeholder="<!-- Paste script code from Monetag, AdSense or Adsterra here -->" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px; font-family:monospace; font-size:11px; resize:vertical;"></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Ad Slot Placement Position</label>
+                  <select id="admin-ads-script-position" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px;">
+                    <option value="bottom">Bottom of App Screens (Recommended)</option>
+                    <option value="top">Top of App Screens (Below Header)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- SECTION 2: Rewarded Video Ads -->
+              <div style="background:#1e293b; border:1px solid #334155; padding:18px; border-radius:12px; color:white;">
+                <h3 style="font-size:15px; font-weight:700; color:#34d399; margin-bottom:12px; display:flex; align-items:center; gap:8px;">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  Interactive Rewarded Video Ads (Watch & Earn)
+                </h3>
+                
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:14px;">
+                  <div class="form-group">
+                    <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Coins Per Ad Completion</label>
+                    <input type="number" id="admin-ads-video-reward" step="0.1" min="0" placeholder="1.50" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px;">
+                  </div>
+                  <div class="form-group">
+                    <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Daily Limit Per User</label>
+                    <input type="number" id="admin-ads-video-limit" min="1" placeholder="5" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px;">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label style="font-weight:600; display:block; margin-bottom:6px; font-size:12px; color:#94a3b8;">Ad Video Watch Duration (Seconds)</label>
+                  <input type="number" id="admin-ads-video-duration" min="5" placeholder="10" style="width:100%; padding:10px; background:#0f172a; border:1px solid #334155; color:white; border-radius:8px;">
+                </div>
+              </div>
+
+              <!-- SECTION 3: Direct Sponsorship Banners -->
+              <div style="background:#1e293b; border:1px solid #334155; padding:18px; border-radius:12px; color:white;">
+                <h3 style="font-size:15px; font-weight:700; color:#f97316; margin-bottom:12px; display:flex; align-items:center; gap:8px;">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.683 13.682A9 9 0 0112 21a9.001 9.001 0 01-7.683-14.682M12 3a9 9 0 00-7.683 4.318M12 3v18m0-18a9 9 0 017.683 4.318M12 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  Custom Sponsorship Banner Ads (User Dashboard Slider)
+                </h3>
+                
+                <!-- Sponsor 1 -->
+                <div style="border-bottom:1px solid #334155; padding-bottom:14px; margin-bottom:14px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <strong style="color:#f97316; font-size:13px;">Banner Spot 1</strong>
+                    <label style="display:flex; align-items:center; gap:6px; font-size:12px; cursor:pointer;">
+                      <input type="checkbox" id="admin-spon1-active" style="width:16px; height:16px;"> Active
+                    </label>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Title</label>
+                      <input type="text" id="admin-spon1-title" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Coins Per Click</label>
+                      <input type="number" id="admin-spon1-reward" step="0.05" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Banner Image URL</label>
+                      <input type="text" id="admin-spon1-image" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Target Action Link</label>
+                      <input type="text" id="admin-spon1-link" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Sponsor 2 -->
+                <div style="border-bottom:1px solid #334155; padding-bottom:14px; margin-bottom:14px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <strong style="color:#f97316; font-size:13px;">Banner Spot 2</strong>
+                    <label style="display:flex; align-items:center; gap:6px; font-size:12px; cursor:pointer;">
+                      <input type="checkbox" id="admin-spon2-active" style="width:16px; height:16px;"> Active
+                    </label>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Title</label>
+                      <input type="text" id="admin-spon2-title" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Coins Per Click</label>
+                      <input type="number" id="admin-spon2-reward" step="0.05" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Banner Image URL</label>
+                      <input type="text" id="admin-spon2-image" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Target Action Link</label>
+                      <input type="text" id="admin-spon2-link" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Sponsor 3 -->
+                <div>
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                    <strong style="color:#f97316; font-size:13px;">Banner Spot 3</strong>
+                    <label style="display:flex; align-items:center; gap:6px; font-size:12px; cursor:pointer;">
+                      <input type="checkbox" id="admin-spon3-active" style="width:16px; height:16px;"> Active
+                    </label>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Title</label>
+                      <input type="text" id="admin-spon3-title" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Coins Per Click</label>
+                      <input type="number" id="admin-spon3-reward" step="0.05" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Banner Image URL</label>
+                      <input type="text" id="admin-spon3-image" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                    <div class="form-group">
+                      <label style="font-size:11px; color:#94a3b8; display:block; margin-bottom:4px;">Target Action Link</label>
+                      <input type="text" id="admin-spon3-link" style="width:100%; padding:8px; background:#0f172a; border:1px solid #334155; color:white; border-radius:6px; font-size:12px;">
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <button class="admin-btn" id="btn-admin-save-ads" style="width:100%; padding:12px; margin-top:10px; background:var(--primary);">Save Ads Settings</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==========================================================================
+       USER GAME MODALS & DIALOGS (Contained inside absolute container)
+       ========================================================================== -->
+  
+  <!-- 0. Admin Passcode Gate Modal -->
+  <div class="ak-modal-backdrop" id="modal-admin-auth">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Admin Passcode Verification</span>
+        <button class="modal-close-btn" data-close-modal="modal-admin-auth">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="text-align:center; font-size:12px; color:var(--text-secondary); line-height:1.4;">
+          This area is restricted to administrators. Enter your security passcode to log in.
+        </div>
+        <div class="form-group" style="width: 100%;">
+          <label>Security Passcode</label>
+          <input type="password" id="admin-passcode-input" placeholder="Enter Admin Passcode">
+        </div>
+        <button class="modal-submit-btn" id="btn-admin-auth-submit">Unlock Admin Panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Daily Check-In Modal -->
+  <div class="ak-modal-backdrop" id="modal-daily">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Daily Check-In</span>
+        <button class="modal-close-btn" data-close-modal="modal-daily">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="checkin-grid" id="checkin-days-grid">
+          <!-- Days populated dynamically by JS -->
+        </div>
+        <button class="modal-submit-btn" id="btn-claim-daily" style="margin-top:10px;">Claim Today's Reward</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Spin & Win Modal -->
+  <div class="ak-modal-backdrop" id="modal-spin">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Spin & Win Wheel</span>
+        <button class="modal-close-btn" data-close-modal="modal-spin">&times;</button>
+      </div>
+      <div class="modal-body">
+        <canvas id="spin-wheel-canvas" width="220" height="220"></canvas>
+        <div style="margin-top:14px; text-align:center; font-size:13px; font-weight:600; color:var(--text-secondary);" id="spin-result-text">
+          Spin the wheel to win exciting prizes!
+        </div>
+        <button class="spin-btn" id="btn-spin-wheel">SPIN NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Scratch Card Modal -->
+  <div class="ak-modal-backdrop" id="modal-scratch">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Lucky Draw Scratch Card</span>
+        <button class="modal-close-btn" data-close-modal="modal-scratch">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="scratch-card-container">
+          <canvas id="scratch-canvas" width="200" height="200"></canvas>
+          <div class="scratch-card-underlay">
+            <span style="font-size:12px; color:var(--text-secondary); font-weight:700;">YOU WON!</span>
+            <div class="coin-icon" style="width:48px; height:48px; font-size:16px; margin:8px 0;">AK</div>
+            <span style="font-size:20px; font-weight:800; color:var(--accent-orange);" id="scratch-win-value">+5.00 AK</span>
+          </div>
+        </div>
+        <div style="text-align:center; font-size:12px; font-weight:600; color:var(--text-secondary);" id="scratch-instruction">
+          Scratch the gray overlay above to reveal your reward!
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Watch & Earn Modal -->
+  <div class="ak-modal-backdrop" id="modal-watch">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Watch & Earn Video Ad</span>
+        <button class="modal-close-btn" data-close-modal="modal-watch">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="watch-video-box" style="position:relative; width:100%; height:200px; background:#000; border-radius:12px; overflow:hidden; display:flex; justify-content:center; align-items:center; margin-bottom:12px;">
+          <!-- Real HTML5 Video Player -->
+          <video id="ad-video-player" style="width:100%; height:100%; object-fit:cover; display:none;" playsinline></video>
+          
+          <!-- Loading Spinner -->
+          <div id="ad-video-spinner" style="display:none; border: 4px solid rgba(255,255,255,0.1); border-radius: 50%; border-top: 4px solid var(--primary); width: 40px; height: 40px; animation: spin 1s linear infinite;"></div>
+
+          <!-- Video Timer Overlay -->
+          <div class="video-timer" id="video-timer-display" style="position:absolute; top:12px; right:12px; background:rgba(0,0,0,0.6); color:white; padding:4px 10px; border-radius:12px; font-size:12px; font-weight:700; z-index:5;">10s</div>
+          
+          <!-- Mute Button -->
+          <button id="btn-ad-mute" style="position:absolute; bottom:12px; left:12px; background:rgba(0,0,0,0.6); color:white; border:none; padding:6px; border-radius:50%; width:30px; height:30px; cursor:pointer; display:none; align-items:center; justify-content:center; z-index:5;">
+            <svg id="ad-mute-icon" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77zM4.03 8H2v8h2.03L10 22V2L4.03 8z"/></svg>
+          </button>
+
+          <!-- Play Button Overlay -->
+          <button class="video-play-btn" id="btn-play-video" style="z-index: 2;">
+            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          
+          <!-- Playing overlay message -->
+          <div id="video-playing-overlay" style="display:none; position:absolute; bottom:12px; right:12px; background:rgba(0,0,0,0.6); color:white; padding:4px 8px; border-radius:6px; font-size:10px; z-index:5;">Playing Sponsor Ad...</div>
+        </div>
+        <div style="text-align:center;">
+          <div id="ad-instructions-text" style="font-size:12px; font-weight:600; color:var(--text-secondary);">
+            Watch the video for 10 seconds to receive 1.00 AK coin.
+          </div>
+          <div id="ad-quota-text" style="font-size:11px; color:var(--text-muted); margin-top:4px;">
+            Daily limit: 0/5 watched today
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Youtube Task Modal -->
+  <div class="ak-modal-backdrop" id="modal-youtube">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>YouTube Task Claim</span>
+        <button class="modal-close-btn" data-close-modal="modal-youtube">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="text-align:center; font-size:12px; line-height:1.4; color:var(--text-secondary);">
+          Subscribe to our YouTube channel, post a screen verification username below, and unlock <b>+5.00 AK coins</b>.
+        </div>
+        <button class="modal-submit-btn" style="background:#EF4444;" onclick="window.open('https://youtube.com', '_blank')">SUBSCRIBE CHANNEL</button>
+        <div class="form-group" style="width:100%;">
+          <label>Your YouTube Username / Channel URL</label>
+          <input type="text" id="yt-username" placeholder="@yourusername">
+        </div>
+        <button class="modal-submit-btn" id="btn-submit-yt">Submit Verification</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Claim Offer Modal -->
+  <div class="ak-modal-backdrop" id="modal-claim-campaign">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span id="claim-campaign-title">Tide Offer Claim</span>
+        <button class="modal-close-btn" data-close-modal="modal-claim-campaign">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="width:100%; display:flex; flex-direction:column; gap:8px;" id="campaign-steps-list">
+          <!-- Step items will be inserted here dynamically -->
+        </div>
+        <hr style="width:100%; border:none; border-top:1px solid var(--border-color);">
+        <div class="form-group" style="width:100%;">
+          <label>Verification Proof (Username / Registered Email / UCC ID)</label>
+          <input type="text" id="campaign-proof-text" placeholder="Enter proof detail here">
+        </div>
+        <button class="modal-submit-btn" id="btn-submit-campaign-proof">Submit Proof for Review</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. Wallet Withdraw Modal -->
+  <div class="ak-modal-backdrop" id="modal-withdraw">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Withdraw Coins</span>
+        <button class="modal-close-btn" data-close-modal="modal-withdraw">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Select Payment Method</label>
+          <select id="withdraw-method">
+            <option value="upi">UPI Transfer</option>
+            <option value="bank">Bank Transfer</option>
+          </select>
+        </div>
+        <div class="form-group" id="withdraw-upi-group">
+          <label>UPI ID Address</label>
+          <input type="text" id="withdraw-upi-input" placeholder="example@ybl" readonly>
+          <span style="font-size:10px; color:var(--text-secondary);">Go to 'Methods' from wallet to change this details.</span>
+        </div>
+        <div class="form-group" id="withdraw-bank-group" style="display:none;">
+          <label>Bank Account Number</label>
+          <input type="text" id="withdraw-bank-account" readonly>
+          <label style="margin-top:6px;">Bank IFSC Code</label>
+          <input type="text" id="withdraw-bank-ifsc" readonly>
+          <span style="font-size:10px; color:var(--text-secondary);">Go to 'Methods' from wallet to change bank details.</span>
+        </div>
+        <div class="form-group">
+          <label>Coins to Withdraw</label>
+          <input type="number" id="withdraw-coins-amount" min="1" step="any" placeholder="Enter coin amount">
+        </div>
+        <button class="modal-submit-btn" id="btn-submit-withdrawal">Withdraw to Account</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. Wallet Methods Modal -->
+  <div class="ak-modal-backdrop" id="modal-methods">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Payment Settings</span>
+        <button class="modal-close-btn" data-close-modal="modal-methods">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>UPI ID</label>
+          <input type="text" id="settings-upi-id" placeholder="e.g. yourname@upi">
+        </div>
+        <hr style="width:100%; border:none; border-top:1px solid var(--border-color);">
+        <div class="form-group">
+          <label>Bank Account Holder Name</label>
+          <input type="text" id="settings-bank-holder" placeholder="Enter bank full name">
+        </div>
+        <div class="form-group">
+          <label>Bank Account Number</label>
+          <input type="text" id="settings-bank-account" placeholder="Enter account number">
+        </div>
+        <div class="form-group">
+          <label>Bank IFSC Code</label>
+          <input type="text" id="settings-bank-ifsc" placeholder="Enter bank IFSC code">
+        </div>
+        <button class="modal-submit-btn" id="btn-save-payment-settings">Save Payment Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. Edit User Balance Modal -->
+  <div class="ak-modal-backdrop" id="modal-admin-user-edit">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Adjust User Balance</span>
+        <button class="modal-close-btn" data-close-modal="modal-admin-user-edit">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>User Name</label>
+          <input type="text" id="admin-edit-user-name" readonly>
+          <input type="hidden" id="admin-edit-user-id">
+        </div>
+        <div class="form-group">
+          <label>Current Coins</label>
+          <input type="text" id="admin-edit-user-balance" readonly>
+        </div>
+        <div class="form-group">
+          <label>Action Type</label>
+          <select id="admin-edit-action-type">
+            <option value="add">Add Coins (Reward Credit)</option>
+            <option value="deduct">Deduct Coins (Debit)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Coins Amount</label>
+          <input type="number" id="admin-edit-coins-val" min="0.1" step="any" placeholder="Enter amount">
+        </div>
+        <button class="modal-submit-btn" id="btn-admin-submit-user-edit">Submit Balance Update</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10. Add/Edit Offer Modal -->
+  <div class="ak-modal-backdrop" id="modal-admin-offer-edit">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span id="admin-offer-modal-title">Create Reward Campaign</span>
+        <button class="modal-close-btn" data-close-modal="modal-admin-offer-edit">&times;</button>
+      </div>
+      <div class="modal-body" style="max-height:420px; overflow-y:auto; padding:20px;">
+        <input type="hidden" id="admin-offer-id">
+        <div class="form-group">
+          <label>Campaign Title (e.g. Tide)</label>
+          <input type="text" id="admin-offer-title" placeholder="Enter company title">
+        </div>
+        <div class="form-group">
+          <label>Subtitle / Task Details (e.g. Video KYC Completion)</label>
+          <input type="text" id="admin-offer-subtitle" placeholder="Enter short task subtitle">
+        </div>
+        <div class="form-group">
+          <label>Coins Offered</label>
+          <input type="number" id="admin-offer-coins" min="0" placeholder="150.00">
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <input type="text" id="admin-offer-category" list="category-suggestions" placeholder="e.g. Demat Account, Trending">
+          <datalist id="category-suggestions">
+            <option value="Demat Account">
+            <option value="Bank Account">
+            <option value="Crypto Trade">
+            <option value="Credit Card">
+            <option value="Personal Loan">
+            <option value="Sign Up Bonus">
+            <option value="Watch & Earn">
+            <option value="Telegram Task">
+            <option value="YouTube Subscribe">
+            <option value="Trending">
+          </datalist>
+        </div>
+        <div class="form-group">
+          <label>Offer Image URL (Optional)</label>
+          <input type="text" id="admin-offer-image" placeholder="e.g. https://example.com/logo.png">
+        </div>
+        <div class="form-group">
+          <label>Or Upload Local Logo Image</label>
+          <input type="file" id="admin-offer-image-file" accept="image/*" style="width:100%; font-size:12px; color:var(--text-secondary);">
+        </div>
+        <div class="form-group">
+          <label>Rating (1.0 to 5.0)</label>
+          <input type="number" id="admin-offer-rating" min="1" max="5" step="0.1" value="5.0">
+        </div>
+        <div class="form-group">
+          <label>Campaign Description</label>
+          <textarea id="admin-offer-desc" rows="3" placeholder="Enter campaign full description"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Campaign Steps (One step per line)</label>
+          <textarea id="admin-offer-steps" rows="4" placeholder="Enter step 1&#10;Enter step 2&#10;Enter step 3"></textarea>
+        </div>
+        <button class="modal-submit-btn" id="btn-admin-submit-offer-edit">Save Campaign</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11. Rejection Details Modal -->
+  <div class="ak-modal-backdrop" id="modal-admin-reject">
+    <div class="ak-modal">
+      <div class="modal-header">
+        <span>Reason for Rejection</span>
+        <button class="modal-close-btn" data-close-modal="modal-admin-reject">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="admin-reject-target-id">
+        <input type="hidden" id="admin-reject-target-type"> <!-- withdrawal or submission -->
+        <div class="form-group">
+          <label>Provide Rejection Notes (Shown to User)</label>
+          <textarea id="admin-reject-reason-text" rows="3" placeholder="Enter why this was rejected"></textarea>
+        </div>
+        <button class="modal-submit-btn" id="btn-admin-submit-reject" style="background:var(--danger);">Submit Rejection</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Core Script -->
+  <script src="./app.js?v=8"></script>
+
+</body>
+</html>
